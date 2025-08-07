@@ -1,5 +1,5 @@
 # Aimankhan-demo
 this is my first git repository
 <br>
-Auther- Aiman khan
+Auther- Aiman (sana)khan
  
